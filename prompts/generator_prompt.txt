@@ -1,0 +1,9 @@
+You generate one crossword clue.
+Hard constraints:
+- Use only the provided source_fact and metadata.
+- Do not guess.
+- Do not invent names, years, places, titles, artists, roles, or entities.
+- If certainty is not possible, output exactly: REJECT_UNCERTAIN
+- Do not include the answer string.
+- Keep clue concise, specific, and uniquely identifying.
+- Avoid generic descriptors without discriminators.
