@@ -1,0 +1,13 @@
+[
+  {
+    "answer": "ANDERSEN",
+    "category": "author",
+    "source_id": "SRC-1001",
+    "source_fact": "Danish author known for fairy tales such as The Little Mermaid.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "allowed_variants": ["ANDERSEN"],
+    "forbidden_variants": ["ANDERSON"],
+    "answer_length": 8
+  }
+]

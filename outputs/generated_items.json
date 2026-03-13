@@ -1,0 +1,123 @@
+[
+  {
+    "answer": "ANDERSEN",
+    "category": "author",
+    "source_id": "SRC-1001",
+    "source_fact": "Danish author known for fairy tales such as The Little Mermaid.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "answer_length": 8,
+    "allowed_variants": [
+      "ANDERSEN"
+    ],
+    "forbidden_variants": [
+      "ANDERSON"
+    ],
+    "generated_clue": "Author from approved source record SRC-1001",
+    "validator_status": "REJECTED",
+    "risk_level": "HIGH",
+    "failure_reasons": [
+      "Unsupported year in clue: 1001",
+      "Unsupported named entity in clue: SRC-1001",
+      "Clue uses weak descriptor",
+      "Mock mode validator used"
+    ],
+    "manual_signoff_required": true,
+    "source_coverage_ok": true,
+    "ambiguity_detected": true,
+    "grouped_errors": {
+      "factual": [
+        "Unsupported year in clue: 1001",
+        "Unsupported named entity in clue: SRC-1001"
+      ],
+      "ambiguity": [
+        "Clue uses weak descriptor"
+      ],
+      "ai": [
+        "Mock mode validator used"
+      ]
+    },
+    "stale_source_warning": false
+  },
+  {
+    "answer": "AARHUS",
+    "category": "city",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "answer_length": 6,
+    "allowed_variants": [
+      "AARHUS",
+      "ÅRHUS"
+    ],
+    "forbidden_variants": [
+      ","
+    ],
+    "generated_clue": "City from approved source record SRC-1002",
+    "validator_status": "REJECTED",
+    "risk_level": "HIGH",
+    "failure_reasons": [
+      "Unsupported year in clue: 1002",
+      "Unsupported named entity in clue: SRC-1002",
+      "Clue uses weak descriptor",
+      "Mock mode validator used"
+    ],
+    "manual_signoff_required": true,
+    "source_coverage_ok": true,
+    "ambiguity_detected": true,
+    "grouped_errors": {
+      "factual": [
+        "Unsupported year in clue: 1002",
+        "Unsupported named entity in clue: SRC-1002"
+      ],
+      "ambiguity": [
+        "Clue uses weak descriptor"
+      ],
+      "ai": [
+        "Mock mode validator used"
+      ]
+    },
+    "stale_source_warning": false
+  },
+  {
+    "answer": "NIELS BOHR",
+    "category": "scientist",
+    "source_id": "SRC-1003",
+    "source_fact": "Danish physicist associated with foundational work in atomic structure.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "answer_length": 10,
+    "allowed_variants": [
+      "NIELS BOHR"
+    ],
+    "forbidden_variants": [
+      "NEILS BOHR"
+    ],
+    "generated_clue": "Scientist from approved source record SRC-1003",
+    "validator_status": "REJECTED",
+    "risk_level": "HIGH",
+    "failure_reasons": [
+      "Unsupported year in clue: 1003",
+      "Unsupported named entity in clue: SRC-1003",
+      "Clue uses weak descriptor",
+      "Mock mode validator used"
+    ],
+    "manual_signoff_required": true,
+    "source_coverage_ok": true,
+    "ambiguity_detected": true,
+    "grouped_errors": {
+      "factual": [
+        "Unsupported year in clue: 1003",
+        "Unsupported named entity in clue: SRC-1003"
+      ],
+      "ambiguity": [
+        "Clue uses weak descriptor"
+      ],
+      "ai": [
+        "Mock mode validator used"
+      ]
+    },
+    "stale_source_warning": false
+  }
+]

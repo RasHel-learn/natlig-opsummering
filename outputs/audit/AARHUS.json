@@ -1,0 +1,110 @@
+{
+  "answer": "AARHUS",
+  "source_input": {
+    "answer": "AARHUS",
+    "category": "city",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "allowed_variants": [
+      "AARHUS",
+      "ÅRHUS"
+    ],
+    "forbidden_variants": [
+      ","
+    ],
+    "answer_length": 6
+  },
+  "normalized_record": {
+    "answer": "AARHUS",
+    "category": "city",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "allowed_variants": [
+      "AARHUS",
+      "ÅRHUS"
+    ],
+    "forbidden_variants": [
+      ","
+    ],
+    "answer_length": 6
+  },
+  "generator_prompt_input": {
+    "answer": "AARHUS",
+    "category": "city",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "constraints": "no guessing, no external facts, reject uncertainty"
+  },
+  "generator_raw_output": "{\"clue\": \"City from approved source record SRC-1002\"}",
+  "validator_prompt_input": {
+    "answer": "AARHUS",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "clue": "City from approved source record SRC-1002",
+    "required_output_schema": {
+      "status": "APPROVED|MANUAL_REVIEW|REJECTED",
+      "reasons": [
+        "string"
+      ],
+      "risk_level": "LOW|MEDIUM|HIGH",
+      "supported_source_fragment": "string",
+      "unsupported_claims": [
+        "string"
+      ],
+      "ambiguity_rationale": "string",
+      "publication_recommendation": "PUBLISH|DO_NOT_PUBLISH"
+    }
+  },
+  "validator_raw_output": "{\"status\": \"APPROVED\", \"reasons\": [\"Mock mode validator used\"], \"risk_level\": \"LOW\", \"supported_source_fragment\": \"Second-largest city in Denmark.\", \"unsupported_claims\": [], \"ambiguity_rationale\": \"none\", \"publication_recommendation\": \"PUBLISH\"}",
+  "deterministic_rule_results": [
+    "Unsupported year in clue: 1002",
+    "Unsupported named entity in clue: SRC-1002",
+    "Clue uses weak descriptor",
+    "Mock mode validator used"
+  ],
+  "final_decision": {
+    "answer": "AARHUS",
+    "category": "city",
+    "source_id": "SRC-1002",
+    "source_fact": "Second-largest city in Denmark.",
+    "approved_status": "APPROVED",
+    "last_verified_date": "2026-01-10",
+    "answer_length": 6,
+    "allowed_variants": [
+      "AARHUS",
+      "ÅRHUS"
+    ],
+    "forbidden_variants": [
+      ","
+    ],
+    "generated_clue": "City from approved source record SRC-1002",
+    "validator_status": "REJECTED",
+    "risk_level": "HIGH",
+    "failure_reasons": [
+      "Unsupported year in clue: 1002",
+      "Unsupported named entity in clue: SRC-1002",
+      "Clue uses weak descriptor",
+      "Mock mode validator used"
+    ],
+    "manual_signoff_required": true,
+    "source_coverage_ok": true,
+    "ambiguity_detected": true,
+    "grouped_errors": {
+      "factual": [
+        "Unsupported year in clue: 1002",
+        "Unsupported named entity in clue: SRC-1002"
+      ],
+      "ambiguity": [
+        "Clue uses weak descriptor"
+      ],
+      "ai": [
+        "Mock mode validator used"
+      ]
+    },
+    "stale_source_warning": false
+  }
+}

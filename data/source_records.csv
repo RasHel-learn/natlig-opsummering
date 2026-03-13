@@ -1,0 +1,4 @@
+answer,category,source_id,source_fact,approved_status,last_verified_date,allowed_variants,forbidden_variants,answer_length
+ANDERSEN,author,SRC-1001,"Danish author known for fairy tales such as The Little Mermaid.",APPROVED,2026-01-10,ANDERSEN,ANDERSON,8
+AARHUS,city,SRC-1002,"Second-largest city in Denmark.",APPROVED,2026-01-10,AARHUS|ÅRHUS,",",6
+NIELS BOHR,scientist,SRC-1003,"Danish physicist associated with foundational work in atomic structure.",APPROVED,2026-01-10,NIELS BOHR,NEILS BOHR,10

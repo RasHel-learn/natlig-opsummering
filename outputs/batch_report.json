@@ -1,0 +1,19 @@
+{
+  "total_items": 3,
+  "approved_count": 0,
+  "manual_review_count": 0,
+  "rejected_count": 3,
+  "ready_for_publication": false,
+  "critical_failures": [
+    "At least one item is REJECTED",
+    "Ambiguity detected in at least one item",
+    "Unresolved MEDIUM/HIGH risk items require manual signoff"
+  ],
+  "summary": "BLOCKED",
+  "risk_summary": {
+    "LOW": 0,
+    "MEDIUM": 0,
+    "HIGH": 3
+  },
+  "release_gate_explanation": "READY_FOR_PUBLICATION only when all items are APPROVED, LOW risk, sourced, unambiguous, and tests passed"
+}
