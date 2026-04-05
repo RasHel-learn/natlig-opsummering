@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoLearn Samtaletræner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>GoLearn Samtaletræner</h1>
+        <p>
+          Træn salg og mødebooking på GoLearn.dk's abonnementsløsninger inden for
+          e-læring og GoLearn Blended workshops (4 timer).
+        </p>
+      </header>
+
+      <section class="panel controls">
+        <div class="field">
+          <label for="scenarioType">Træningstype</label>
+          <select id="scenarioType">
+            <option value="meeting">Mødebooking</option>
+            <option value="sales">Salgssamtale</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="difficulty">Sværhedsgrad</label>
+          <select id="difficulty">
+            <option value="easy">Let</option>
+            <option value="medium">Mellem</option>
+            <option value="hard">Svær</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="persona">Persona</label>
+          <select id="persona">
+            <option value="gatekeeper">Gatekeeper</option>
+            <option value="director">Direktør</option>
+            <option value="training_manager">Uddannelsesansvarlig</option>
+          </select>
+        </div>
+
+        <button id="startBtn">Start ny træning</button>
+      </section>
+
+      <section class="panel session">
+        <div class="session-meta">
+          <span id="status">Vælg indstillinger og start træning.</span>
+          <span id="score">Score: 0</span>
+        </div>
+        <div id="chat" class="chat" aria-live="polite"></div>
+
+        <form id="chatForm" class="chat-input" autocomplete="off">
+          <input
+            id="userInput"
+            type="text"
+            placeholder="Skriv dit svar her..."
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section class="panel tips">
+        <h2>Hvad træner du?</h2>
+        <ul>
+          <li>Mødebooking med tydelig værdi på under 20 sekunder.</li>
+          <li>Behovsafdækning på e-læringsabonnement.</li>
+          <li>Positionering af GoLearn Blended 4-timers workshops.</li>
+          <li>Håndtering af indvendinger og tydeligt næste skridt.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="trainer.js"></script>
+  </body>
+</html>
